@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário | Lorena Gavião</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <div class="logo">
+                Lorena Gavião
+                <span>1º Info</span>
+            </div>
+            <nav class="nav">
+                <a href="index.html">Início</a>
+                <a href="curriculo.html">Currículo</a>
+                <a href="educacao-fisica.html">Educação Física</a>
+                <a href="formulario.html" class="ativo">Formulário</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="pagina-conteudo">
+            <div class="pagina-header">
+                <h1>Formulário de Contato</h1>
+                <p>Envie uma mensagem ou proposta de oportunidade</p>
+            </div>
+
+            <div class="pagina-body">
+                <div class="form-container">
+                    <form action="#" method="post">
+                        <div class="campo-form">
+                            <label for="nome">Nome completo</label>
+                            <input type="text" id="nome" name="nome" required placeholder="Digite seu nome">
+                        </div>
+
+                        <div class="campo-form">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" required placeholder="seu@email.com">
+                        </div>
+
+                        <div class="campo-form">
+                            <label for="telefone">Telefone</label>
+                            <input type="tel" id="telefone" name="telefone" placeholder="(11) 99999-9999">
+                        </div>
+
+                        <div class="campo-form">
+                            <label for="assunto">Assunto</label>
+                            <select id="assunto" name="assunto">
+                                <option value="">Selecione uma opção...</option>
+                                <option value="jovem-aprendiz">Oportunidade Jovem Aprendiz</option>
+                                <option value="estagio">Estágio / Informática</option>
+                                <option value="trabalho-escolar">Trabalho Escolar / Projeto</option>
+                                <option value="contato">Contato Geral</option>
+                            </select>
+                        </div>
+
+                        <div class="campo-form">
+                            <label>Preferência de retorno</label>
+                            <div class="opcoes-grupo">
+                                <label><input type="radio" name="retorno" value="email" checked> E-mail</label>
+                                <label><input type="radio" name="retorno" value="telefone"> Telefone</label>
+                            </div>
+                        </div>
+
+                        <div class="campo-form">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem" required placeholder="Escreva sua mensagem aqui..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>Portfólio escolar • Lorena Gabrielly Gavião • IFSP Campus Salto • 2026</p>
+    </footer>
+</body>
+</html>

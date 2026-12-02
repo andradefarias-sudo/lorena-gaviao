@@ -1,0 +1,521 @@
+/* ===== Reset e Base ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* Rosa predominante */
+    --rosa-principal: #e91e63;
+    --rosa-escuro: #c2185b;
+    --rosa-claro: #f8bbd9;
+    --rosa-suave: #fce4ec;
+    --rosa-muito-claro: #fff0f5;
+    
+    --texto: #333333;
+    --texto-suave: #555555;
+    --texto-claro: #777777;
+    --branco: #ffffff;
+    --cinza-fundo: #fafafa;
+    --sombra: 0 4px 20px rgba(233, 30, 99, 0.12);
+    --sombra-forte: 0 8px 30px rgba(233, 30, 99, 0.18);
+    --borda-radius: 12px;
+    --transicao: 0.3s ease;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: var(--cinza-fundo);
+    color: var(--texto);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: var(--transicao);
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* ===== Header / Navegação ===== */
+.site-header {
+    background: linear-gradient(135deg, var(--rosa-escuro), var(--rosa-principal));
+    color: var(--branco);
+    padding: 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 15px rgba(194, 24, 91, 0.3);
+}
+
+.header-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 14px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.logo {
+    font-size: 1.35rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo span {
+    background: rgba(255,255,255,0.2);
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+.nav {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.nav a {
+    color: var(--branco);
+    padding: 8px 16px;
+    border-radius: 50px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    background: transparent;
+}
+
+.nav a:hover,
+.nav a.ativo {
+    background: rgba(255,255,255,0.25);
+}
+
+/* ===== Container principal ===== */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 30px 20px 50px;
+}
+
+/* ===== Hero / Página inicial ===== */
+.hero {
+    background: var(--branco);
+    border-radius: var(--borda-radius);
+    box-shadow: var(--sombra);
+    overflow: hidden;
+    margin-bottom: 40px;
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 0;
+}
+
+.hero-sem-foto {
+    grid-template-columns: 1fr;
+}
+
+.hero-sem-foto .hero-texto {
+    text-align: center;
+    padding: 50px 40px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.hero-sem-foto .hero-texto p {
+    max-width: none;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero-foto {
+    background: linear-gradient(160deg, var(--rosa-claro), var(--rosa-suave));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 30px;
+}
+
+.hero-foto img {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid var(--branco);
+    box-shadow: 0 8px 25px rgba(233, 30, 99, 0.25);
+}
+
+.hero-texto {
+    padding: 45px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero-texto h1 {
+    font-size: 2.2rem;
+    color: var(--rosa-escuro);
+    margin-bottom: 8px;
+}
+
+.hero-texto .subtitulo {
+    font-size: 1.15rem;
+    color: var(--texto-suave);
+    margin-bottom: 18px;
+}
+
+.hero-texto p {
+    color: var(--texto-claro);
+    margin-bottom: 25px;
+    max-width: 420px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--rosa-principal);
+    color: var(--branco);
+    padding: 12px 28px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    box-shadow: 0 4px 15px rgba(233, 30, 99, 0.35);
+    transition: var(--transicao);
+}
+
+.btn:hover {
+    background: var(--rosa-escuro);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(233, 30, 99, 0.4);
+}
+
+.btn-secundario {
+    background: transparent;
+    color: var(--rosa-principal);
+    border: 2px solid var(--rosa-principal);
+    box-shadow: none;
+    margin-left: 12px;
+}
+
+.btn-secundario:hover {
+    background: var(--rosa-suave);
+    color: var(--rosa-escuro);
+}
+
+/* ===== Seção de trabalhos ===== */
+.secao-titulo {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.secao-titulo h2 {
+    font-size: 1.7rem;
+    color: var(--rosa-escuro);
+    margin-bottom: 8px;
+}
+
+.secao-titulo p {
+    color: var(--texto-claro);
+}
+
+.trabalhos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    margin-bottom: 40px;
+}
+
+.card-trabalho {
+    background: var(--branco);
+    border-radius: var(--borda-radius);
+    box-shadow: var(--sombra);
+    overflow: hidden;
+    transition: var(--transicao);
+    border-top: 4px solid var(--rosa-principal);
+}
+
+.card-trabalho:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--sombra-forte);
+}
+
+.card-trabalho .card-header {
+    background: var(--rosa-suave);
+    padding: 20px;
+    text-align: center;
+}
+
+.card-trabalho .card-header .icone {
+    font-size: 2.4rem;
+    margin-bottom: 8px;
+}
+
+.card-trabalho .card-body {
+    padding: 22px;
+}
+
+.card-trabalho h3 {
+    color: var(--rosa-escuro);
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.card-trabalho p {
+    color: var(--texto-suave);
+    font-size: 0.95rem;
+    margin-bottom: 18px;
+}
+
+.card-trabalho .link-trabalho {
+    color: var(--rosa-principal);
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.card-trabalho .link-trabalho:hover {
+    text-decoration: underline;
+}
+
+/* ===== Página de conteúdo (currículo, trabalhos) ===== */
+.pagina-conteudo {
+    background: var(--branco);
+    border-radius: var(--borda-radius);
+    box-shadow: var(--sombra);
+    overflow: hidden;
+}
+
+.pagina-header {
+    background: linear-gradient(135deg, var(--rosa-escuro), var(--rosa-principal));
+    color: var(--branco);
+    padding: 35px 40px;
+    text-align: center;
+}
+
+.pagina-header h1 {
+    font-size: 1.9rem;
+    margin-bottom: 6px;
+}
+
+.pagina-header p {
+    opacity: 0.9;
+    font-size: 1rem;
+}
+
+.pagina-body {
+    padding: 40px;
+}
+
+/* ===== Currículo específico ===== */
+.curriculo-header {
+    text-align: center;
+    padding: 40px 30px 30px;
+    background: linear-gradient(135deg, var(--rosa-escuro), var(--rosa-principal));
+    color: var(--branco);
+}
+
+.curriculo-header img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid rgba(255,255,255,0.9);
+    margin: 0 auto 18px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+}
+
+.curriculo-header h1 {
+    font-size: 2.1rem;
+    margin-bottom: 12px;
+}
+
+.contato-info {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    font-size: 0.95rem;
+    opacity: 0.95;
+}
+
+.curriculo-body {
+    padding: 40px;
+}
+
+.secao-curriculo {
+    margin-bottom: 32px;
+}
+
+.secao-curriculo:last-child {
+    margin-bottom: 0;
+}
+
+.secao-curriculo h2 {
+    font-size: 1.15rem;
+    color: var(--rosa-escuro);
+    border-bottom: 2px solid var(--rosa-principal);
+    padding-bottom: 8px;
+    margin-bottom: 16px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.objetivo-box {
+    background: var(--rosa-suave);
+    border-left: 5px solid var(--rosa-principal);
+    padding: 16px 20px;
+    border-radius: 0 8px 8px 0;
+    font-size: 1.05rem;
+}
+
+.habilidades {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.habilidade {
+    background: var(--rosa-muito-claro);
+    color: var(--rosa-escuro);
+    padding: 8px 18px;
+    border-radius: 50px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    border: 1px solid var(--rosa-claro);
+}
+
+/* ===== Página do trabalho Educação Física ===== */
+.entrevista-box {
+    background: var(--rosa-muito-claro);
+    border-radius: 10px;
+    padding: 22px;
+    margin-bottom: 20px;
+    border-left: 4px solid var(--rosa-principal);
+}
+
+.entrevista-box h3 {
+    color: var(--rosa-escuro);
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.entrevista-box p {
+    color: var(--texto-suave);
+    margin-bottom: 8px;
+}
+
+.tag {
+    display: inline-block;
+    background: var(--rosa-principal);
+    color: white;
+    padding: 3px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    margin-right: 6px;
+    margin-bottom: 6px;
+}
+
+/* ===== Vídeo ===== */
+.video-container {
+    position: relative;
+    width: 100%;
+    max-width: 720px;
+    margin: 0 auto;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 25px rgba(233, 30, 99, 0.2);
+    background: #000;
+}
+
+.video-container video {
+    width: 100%;
+    height: auto;
+    display: block;
+    max-height: 480px;
+}
+
+/* ===== Footer ===== */
+.site-footer {
+    background: var(--rosa-escuro);
+    color: rgba(255,255,255,0.85);
+    text-align: center;
+    padding: 22px;
+    font-size: 0.9rem;
+    margin-top: 20px;
+}
+
+.site-footer a {
+    color: var(--rosa-claro);
+}
+
+/* ===== Responsivo ===== */
+@media (max-width: 768px) {
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-foto {
+        padding: 30px 20px;
+    }
+
+    .hero-foto img {
+        width: 160px;
+        height: 160px;
+    }
+
+    .hero-texto {
+        padding: 30px 24px;
+        text-align: center;
+    }
+
+    .hero-texto p {
+        max-width: none;
+    }
+
+    .hero-sem-foto .hero-texto {
+        padding: 35px 20px;
+    }
+
+    .btn-secundario {
+        margin-left: 0;
+        margin-top: 10px;
+        display: inline-block;
+    }
+
+    .header-inner {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav {
+        justify-content: center;
+    }
+
+    .pagina-body,
+    .curriculo-body {
+        padding: 28px 20px;
+    }
+
+    .contato-info {
+        flex-direction: column;
+        gap: 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-texto h1 {
+        font-size: 1.7rem;
+    }
+
+    .secao-titulo h2 {
+        font-size: 1.4rem;
+    }
+}
